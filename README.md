@@ -9,7 +9,7 @@ Installation
 ## Bash
 * Clone repository, for example,  into `~/.bash/mysql-colorize`
 ```sh
-git clone https://github.com/horosgrisa/mysql-colorize.bash ~/.bash/mysql-colorize
+git clone https://github.com/zpm-zsh/mysql-colorize ~/.bash/mysql-colorize
 ```
 * After that source  mysql-colorize.bash.
 ```sh
@@ -18,16 +18,16 @@ source ~/.bash/mysql-colorize/mysql-colorize.bash
 
 ## Zsh
 
-## If you use my [ZPM](https://github.com/horosgrisa/ZPM)
+## If you use my [ZPM](https://github.com/zpm-zsh/zpm)
 
-* Add `Plug horosgrisa/mysql-colorize` into `.zshrc`
+* Add `zpm load zpm-zsh/mysql-colorize` into `.zshrc`
 
 ## If you use [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 
 * Clone repository into `~/.oh-my-zsh/custom/plugins`
 ```sh
 cd ~/.oh-my-zsh/custom/plugins
-git clone https://github.com/horosgrisa/mysql-colorize
+git clone https://github.com/zpm-zsh/mysql-colorize
 ```
 * After that mysql-colorize to your oh-my-zsh plugins array.
 

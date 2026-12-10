@@ -4,4 +4,4 @@
 0="${${ZERO:-${0:#$ZSH_ARGZERO}}:-${(%):-%N}}"
 0="${${(M)0:#/*}:-$PWD/$0}"
 
-alias mysql="command mysql --pager=${0:h}/mycat"
+alias mysql="command mysql --pager=${(q)${0:h}}/mycat"
